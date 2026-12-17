@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nashipai Kisipan | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">NK<span>.</span></a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="hero-content reveal">
+      <p class="greeting">Hello, I'm</p>
+      <h1>Nashipai <span class="gradient-text">Kisipan</span></h1>
+      <h2>I'm a <span class="typed" id="typed"></span><span class="caret">|</span></h2>
+      <p class="tagline">Software engineering student based in Kenya, building clean, useful and creative digital experiences.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/Betsy-web934?tab=repositories" target="_blank" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/betsy-nashipai-5b0819422" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:nashipaikisipan@gmail.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+    <div class="hero-image reveal">
+      <div class="avatar">NK</div>
+    </div>
+    <a href="#about" class="scroll-down">↓</a>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <h2 class="section-title reveal">About <span class="gradient-text">Me</span></h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm a passionate software engineering student who loves turning ideas into working products. I enjoy problem-solving with Python and C, designing interfaces, and learning something new every day.</p>
+        <p>Outside of code, I'm into design with Canva, video editing with CapCut, fitness, and helping people communicate their ideas clearly.</p>
+        <a href="#" class="btn btn-primary" download>Download CV</a>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><h3 class="counter" data-target="10">0</h3><p>Projects</p></div>
+        <div class="stat"><h3 class="counter" data-target="90">0</h3><p>Days of Python</p></div>
+        <div class="stat"><h3 class="counter" data-target="5">0</h3><p>Technologies</p></div>
+        <div class="stat"><h3 class="counter" data-target="100">0</h3><p>% Commitment</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <h2 class="section-title reveal">My <span class="gradient-text">Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill reveal"><div class="skill-info"><span>Python</span><span>80%</span></div><div class="bar"><div class="fill" data-width="80"></div></div></div>
+      <div class="skill reveal"><div class="skill-info"><span>C Programming</span><span>70%</span></div><div class="bar"><div class="fill" data-width="70"></div></div></div>
+      <div class="skill reveal"><div class="skill-info"><span>HTML &amp; CSS</span><span>85%</span></div><div class="bar"><div class="fill" data-width="85"></div></div></div>
+      <div class="skill reveal"><div class="skill-info"><span>JavaScript</span><span>65%</span></div><div class="bar"><div class="fill" data-width="65"></div></div></div>
+      <div class="skill reveal"><div class="skill-info"><span>Git &amp; GitHub</span><span>75%</span></div><div class="bar"><div class="fill" data-width="75"></div></div></div>
+      <div class="skill reveal"><div class="skill-info"><span>UI Design (Canva)</span><span>85%</span></div><div class="bar"><div class="fill" data-width="85"></div></div></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <h2 class="section-title reveal">Featured <span class="gradient-text">Projects</span></h2>
+    <div class="filters reveal">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="web">Web</button>
+      <button class="filter" data-filter="python">Python</button>
+      <button class="filter" data-filter="design">Design</button>
+    </div>
+    <div class="projects-grid">
+      <article class="card reveal" data-category="web">
+        <div class="card-img" style="--c1:#7c3aed;--c2:#ec4899">🌐</div>
+        <div class="card-body">
+          <h3>Personal Portfolio</h3>
+          <p>A responsive, interactive portfolio built with HTML, CSS and vanilla JavaScript.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="card-links"><a href="#">Live</a><a href="#">Code</a></div>
+        </div>
+      </article>
+      <article class="card reveal" data-category="python">
+        <div class="card-img" style="--c1:#0ea5e9;--c2:#22c55e">🐍</div>
+        <div class="card-body">
+          <h3>90 Days of Python</h3>
+          <p>A daily coding challenge: scripts, mini-games and automation tools.</p>
+          <div class="tags"><span>Python</span><span>CLI</span></div>
+          <div class="card-links"><a href="#">Code</a></div>
+        </div>
+      </article>
+      <article class="card reveal" data-category="python">
+        <div class="card-img" style="--c1:#f59e0b;--c2:#ef4444">🧾</div>
+        <div class="card-body">
+          <h3>Invoice Generator</h3>
+          <p>A simple tool that creates and tracks invoices for small businesses.</p>
+          <div class="tags"><span>Python</span><span>PDF</span></div>
+          <div class="card-links"><a href="#">Code</a></div>
+        </div>
+      </article>
+      <article class="card reveal" data-category="web">
+        <div class="card-img" style="--c1:#14b8a6;--c2:#6366f1">💪</div>
+        <div class="card-body">
+          <h3>Fitness Tracker</h3>
+          <p>A web app to plan no-equipment workouts and track monthly progress.</p>
+          <div class="tags"><span>JS</span><span>LocalStorage</span></div>
+          <div class="card-links"><a href="#">Live</a><a href="#">Code</a></div>
+        </div>
+      </article>
+      <article class="card reveal" data-category="design">
+        <div class="card-img" style="--c1:#ec4899;--c2:#f97316">🎨</div>
+        <div class="card-body">
+          <h3>Brand Designs</h3>
+          <p>Posters, social media graphics and branding made in Canva.</p>
+          <div class="tags"><span>Canva</span><span>Branding</span></div>
+          <div class="card-links"><a href="#">View</a></div>
+        </div>
+      </article>
+      <article class="card reveal" data-category="design">
+        <div class="card-img" style="--c1:#8b5cf6;--c2:#06b6d4">🎬</div>
+        <div class="card-body">
+          <h3>Video Edits</h3>
+          <p>Short-form videos and reels edited with CapCut.</p>
+          <div class="tags"><span>CapCut</span><span>Video</span></div>
+          <div class="card-links"><a href="#">Watch</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <h2 class="section-title reveal">Get In <span class="gradient-text">Touch</span></h2>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p>Have a project, internship or idea? I'd love to hear from you.</p>
+        <div class="info-item">📧 <a href="mailto:nashipaikisipan@gmail.com">nashipaikisipan@gmail.com</a></div>
+        <div class="info-item">📍 Kenya</div>
+      </div>
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Nashipai Kisipan. Built with ❤️</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
