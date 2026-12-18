@@ -234,6 +234,14 @@ a { color: inherit; text-decoration: none; }
   font-size: 4rem;
   background: linear-gradient(135deg, var(--c1), var(--c2));
 }
+.project-image { position: relative; overflow: hidden; }
+.project-image img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: top center;
+}
+.brand-design-image { background: #262626; }
+.brand-design-image img { object-fit: contain; object-position: center; }
 .card-body { padding: 1.5rem; }
 .card-body h3 { margin-bottom: 0.5rem; }
 .card-body p { color: var(--muted); font-size: 0.92rem; }
